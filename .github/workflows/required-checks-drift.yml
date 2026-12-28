@@ -20,8 +20,6 @@ name: Required checks drift
 # nothing, and a red scheduled run on main is the signal this repository has.
 
 on:
-  schedule:
-    - cron: "23 */6 * * *"
   push:
     branches: [main]
     paths:

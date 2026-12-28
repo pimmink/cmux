@@ -6,8 +6,6 @@ name: Prune R2 cache
 # `latest/` pointer names. It is a dry run unless a dispatch asks to delete or
 # the repository variable CI_R2_CACHE_PRUNE_DELETE is 1.
 on:
-  schedule:
-    - cron: "23 5 * * *"
   workflow_dispatch:
     inputs:
       delete:

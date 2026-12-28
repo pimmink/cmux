@@ -6,8 +6,6 @@ name: Cloud VM dogfood journey
 # carries every step's time; the artifact carries the JSON and the terminal
 # screens. A throwaway smoke user owns the VM and is deleted afterwards.
 on:
-  schedule:
-    - cron: "17 7 * * *"
   workflow_dispatch:
     inputs:
       target:

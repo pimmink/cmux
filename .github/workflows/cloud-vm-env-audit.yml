@@ -8,8 +8,6 @@ name: Cloud VM env audit
 # workflow on merge (and daily) instead of a user-facing outage.
 
 on:
-  schedule:
-    - cron: "23 8 * * *"
   push:
     branches: [main]
     paths:

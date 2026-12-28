@@ -8,8 +8,6 @@ name: Prune R2 binaries
 # a dispatch asks to delete or the repository variable R2_BINARIES_PRUNE_DELETE
 # is 1.
 on:
-  schedule:
-    - cron: "53 7 * * *"
   workflow_dispatch:
     inputs:
       delete:

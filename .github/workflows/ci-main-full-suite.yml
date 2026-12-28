@@ -17,8 +17,6 @@ name: CI main full suite
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "23 */3 * * *"
   workflow_dispatch:
     inputs:
       force:

@@ -6,8 +6,6 @@ name: R2 storage census
 # the environment that already guards it; the cmux-nightly-next bucket's key is
 # limited to the nightly-next branch and is not read here.
 on:
-  schedule:
-    - cron: "41 6 * * 1"
   workflow_dispatch:
 
 permissions: {}
